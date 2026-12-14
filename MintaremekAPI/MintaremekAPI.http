@@ -1,0 +1,6 @@
+@MintaremekAPI_HostAddress = http://localhost:5255
+
+GET {{MintaremekAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
